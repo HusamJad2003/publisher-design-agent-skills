@@ -1,15 +1,17 @@
 ---
 name: google-slides-and-canva-print-layouts
-description: Dual-platform Google Slides print layouts (A4/Letter/CMYK-safe PDF), Canva brand kits & Arabic RTL typography.
+description: Build print flyers, certificates, and batch decks in Google Slides, Apps Script, and Canva.
 ---
 
-# google-slides-and-canva-print-layouts *(v1.0.0 — Experimental)*
+# google-slides-and-canva-print-layouts *(v1.1.0 — Experimental)*
 
-Dual-platform Google Slides print layouts (A4/Letter/CMYK-safe PDF), Canva brand kits & Arabic RTL typography.
+Cloud-native **Google Slides** custom page setups, **Apps Script** batch flyer/certificate PDF generation, and **Canva** print-safe flyer/poster layouts.
 
-## Core Dual-Platform Rules (Microsoft ↔ Google)
-**2026 Critical Alert:** Microsoft **Publisher retired October 2026** (M365: Oct 1, 2026; LTSC/2021: Oct 13, 2026)! Never start new `.pub` files — convert legacy `.pub` to PDF and migrate editable assets to Word/PPT/Designer or Google Slides/Canva.
+## Core Dual-Platform Rules
+- **ALWAYS** override Google Slides' default `16:9` screen ratio to exact `A4`/`A5`/`Letter` (+ `3 mm` bleed for edge-to-edge press!), keep text `>= 5 mm` inside trim, and use `SlidesApp` token replacement (`{{NAME}}`) + `saveAndClose()` before Drive PDF export.
+- **NEVER** rely on free RGB-only web previews for offset CMYK color matching, overwrite the master Slides template file, or run unguarded loops past the Apps Script `6 min` cap.
+- **Arabic RTL:** Use Google Fonts (`Cairo`, `Tajawal`, `IBM Plex Sans Arabic`), set right-aligned RTL paragraph direction, and inspect exported PDFs for intact BiDi phones/prices.
 
-## Official References & Siblings
-- [playbook-and-videos.md](./references/playbook-and-videos.md)
+## Full Reference
+- [playbook-and-videos.md](./references/playbook-and-videos.md) — Slides custom page setup, Apps Script batch PDF flow, Canva print export limits, RTL print QA & verified videos.
 - Ecosystem Index: [`../../docs/guides/OFFICE_ECOSYSTEM_INDEX.md`](../../docs/guides/OFFICE_ECOSYSTEM_INDEX.md)

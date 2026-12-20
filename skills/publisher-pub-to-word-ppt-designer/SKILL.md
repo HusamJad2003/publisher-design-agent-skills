@@ -1,15 +1,17 @@
 ---
 name: publisher-pub-to-word-ppt-designer
-description: Archive .pub -> PDF immediately; rebuild newsletters in Word, flyers/posters in PowerPoint & social graphics in Microsoft Designer.
+description: Migrate legacy .pub files before Oct 2026 EOL into Word, PowerPoint, and Microsoft Designer.
 ---
 
-# publisher-pub-to-word-ppt-designer *(v1.0.0 — Experimental)*
+# publisher-pub-to-word-ppt-designer *(v1.1.0 — Experimental)*
 
-Archive .pub -> PDF immediately; rebuild newsletters in Word, flyers/posters in PowerPoint & social graphics in Microsoft Designer.
+Step-by-step archival & rebuild workflow for migrating legacy Microsoft Publisher `.pub` publications before the **October 2026 EOL** into **Word**, **PowerPoint**, **Microsoft Designer**, or **Affinity Publisher**.
 
-## Core Dual-Platform Rules (Microsoft ↔ Google)
-**2026 Critical Alert:** Microsoft **Publisher retired October 2026** (M365: Oct 1, 2026; LTSC/2021: Oct 13, 2026)! Never start new `.pub` files — convert legacy `.pub` to PDF and migrate editable assets to Word/PPT/Designer or Google Slides/Canva.
+## Core Dual-Platform Rules
+- **ALWAYS** archive **two** outputs from every legacy `.pub` while Publisher still opens: (1) Press-ready **High-Quality PDF** + (2) Editable `.docx`/`.pptx` rebuild master (or IDML/PDF for Affinity/InDesign).
+- **NEVER** overwrite the only `.pub` original before checking text reflow, linked image paths, Arabic shaping, and exact page dimensions.
+- **Print Safety:** Embed fonts, convert RGB screen neons before offset press, maintain `3 mm` bleed & `5 mm` inner safe margin.
 
-## Official References & Siblings
-- [playbook-and-videos.md](./references/playbook-and-videos.md)
+## Full Reference
+- [playbook-and-videos.md](./references/playbook-and-videos.md) — Batch `.pub` export checklist, `.pub → Word/PPT/Designer` conversion table, CMYK/bleed audit & troubleshooting.
 - Ecosystem Index: [`../../docs/guides/OFFICE_ECOSYSTEM_INDEX.md`](../../docs/guides/OFFICE_ECOSYSTEM_INDEX.md)

@@ -1,17 +1,64 @@
-# publisher-pub-to-word-ppt-designer — Playbook & Verified Videos (`v1.0.0` Experimental)
+# publisher-pub-to-word-ppt-designer — Legacy `.pub` Archival & Rebuild Guide (`v1.1.0` Experimental)
 
-## Core Engineering Guidance
-**2026 Critical Alert:** Microsoft **Publisher retired October 2026** (M365: Oct 1, 2026; LTSC/2021: Oct 13, 2026)! Never start new `.pub` files — convert legacy `.pub` to PDF and migrate editable assets to Word/PPT/Designer or Google Slides/Canva.
+Operational playbook for rescuing Microsoft Publisher (`.pub`) assets cleanly ahead of the **October 2026 End of Life** into durable Microsoft 365, open-source, or commercial press formats.
 
-## Open-Source & Official Docs
-Microsoft Publisher EOL guide · Google Slides API `presentations.batchUpdate`
+---
 
-## Top Verified YouTube Videos (45 total: 45 EN / 0 AR)
-- [PRO Animated PowerPoint Presentation - Easy Tutorial](https://www.youtube.com/watch?v=3TLjFhv9IRk) — *Slides by Sander* (`1,513,480`v, `EN`, `5` ch)
-- [TIPS IN MAKING AESTHETIC GOOGLE SLIDE PRESENTATION I GoogleSlide prese](https://www.youtube.com/watch?v=lBDtYI7iZbY) — *Jesserie Prieto* (`419,659`v, `EN`, `13` ch)
-- [Creating impactful presentations](https://www.youtube.com/watch?v=70AMDCJSthY) — *Canva* (`297,314`v, `EN`, `3` ch)
-- [How to Make AI Presentations & Charts with Gemini, Slides & Sheets - G](https://www.youtube.com/watch?v=SJu96hkc8N0) — *Google Workspace* (`28,856`v, `EN`, `6` ch)
-- [12 Tips To Design Google Slides Like A Pro](https://www.youtube.com/watch?v=O5cNDVlrUng) — *Dean Stokes - Tech Tutorials* (`82,272`v, `EN`, `12` ch)
-- [What Microsoft doesn’t want you to know about Microsoft Office](https://www.youtube.com/watch?v=diwvbVgloSw) — *Liron Segev* (`2,796,984`v, `EN`, `0` ch)
-- [🎓 How to Design Certificate in Microsoft Word - MS Word Certificate De](https://www.youtube.com/watch?v=Wc2LKiSWiiI) — *Sharda Computer * (`356,028`v, `EN`, `0` ch)
-- [Microsoft Word Certificate Design - How to create Certificates in MS W](https://www.youtube.com/watch?v=qYJtFQhjkVg) — *Graphic Island* (`1,765,939`v, `EN`, `0` ch)
+## 1. Pre-EOL 4-Step Rescue Pipeline (Run on Every Folder of `.pub` Files!)
+
+1. **Inventory & Priority Triage:** Rank files into **Tier 1** (active templates: letterhead, invoices, brochures, certificates), **Tier 2** (annual/seasonal promos), **Tier 3** (historical archives — PDF only!).
+2. **Dual Archive Export (While Publisher Opens!):**
+   - **High-Quality Print PDF** (`File → Export → Create PDF/XPS → Options: High Quality Printing`, `ISO 19005-1 PDF/A` for Tier 3 legal archives!).
+   - **Embedded Asset Rescue:** `File → Info → Commercial Print Settings → Graphics Manager` → save linked/embedded `>= 300 DPI` logos & photos into an organized `/assets/` folder (avoids losing images!).
+   - **Word/Text Backup:** Save copy as `.docx` (for text-heavy newsletters) or copy vector shapes to **PowerPoint** (for visual flyers).
+3. **Rebuild Editable Master (Pick Right Target):**
+   - **Text-Heavy / Multi-Page (`> 4` pages):** **Microsoft Word** (columns, styles, `Book Fold`, Mail Merge).
+   - **Visual Single-Sheet / Flyer / Card / Certificate:** **PowerPoint** (exact custom `Slide Size` in cm/inches, Lock Guides, `Merge Shapes`).
+   - **Quick Social / AI Poster Variants:** **Microsoft Designer** (PNG/PDF social squares & stories — *not* CMYK press!).
+   - **Pro Offset CMYK / Bleed Printing:** **Affinity Publisher** / **Adobe InDesign** / **Scribus** (free open source!).
+4. **Side-by-Side Visual QA Sign-Off:** Overlay new PDF over archived `.pub` PDF — verify margins, logos, Arabic shaping, QR/barcodes, contact phone numbers, and page count!
+
+---
+
+## 2. Exact Target Mapping & Custom Page Sizes (Metric `A`-Series + Bleed)
+
+| Asset | Trim Size (`W × H`) | Size w/ `3 mm` Bleed | Recommended Rebuild App |
+| :--- | :---: | :---: | :--- |
+| **A4 Flyer / Letterhead** | `210 × 297 mm` | `216 × 303 mm` | Word / PowerPoint / Slides |
+| **A5 Flyer / Booklet Page** | `148 × 210 mm` | `154 × 216 mm` | Word (`Book Fold`) / PowerPoint |
+| **A3 Poster** | `297 × 420 mm` | `303 × 426 mm` | PowerPoint / Canva / Scribus |
+| **Trifold Brochure (A4)** | `297 × 210 mm` (3 panels: `99 / 99 / 99` or `97 / 100 / 100` fold panel!) | `303 × 216 mm` | PowerPoint / Affinity / Scribus |
+| **Business Card (EU/MENA)** | `85 × 55 mm` *(US: `88.9 × 50.8 mm`)* | `91 × 61 mm` | PowerPoint / Canva / Scribus |
+| **Certificate (A4 Landscape)** | `297 × 210 mm` | `303 × 216 mm` | Word Mail Merge / Slides batch `.gs` |
+
+*(Trifold fold math: make the **inner tuck panel `2–3 mm` narrower** — e.g., `97 mm` vs `100 / 100 mm` — so it closes flat without buckling! Mirror left↔right for Arabic RTL!)*
+
+---
+
+## 3. Word & PowerPoint Rebuild Tricks (Replacing Publisher Features)
+
+| Publisher Feature | Exact Replacement in Word / PowerPoint |
+| :--- | :--- |
+| **Master Pages (Headers/Logos)** | **PowerPoint Slide Master** (`View → Slide Master`) or **Word Header/Footer** |
+| **Linked Text Boxes (Story Flow)** | **Word** columns & section breaks (or **PowerPoint** manual frames — no story linking!) |
+| **Catalog Mail Merge** | **Word → Mailings → Start Mail Merge** (`Excel` `.xlsx` source; keep IDs/dates formatted!) |
+| **Guides & Baseline Margins** | **PowerPoint → View → Guides** (`Right-Click → Add Vertical/Horizontal Guide`, snap grid `0.1 cm`) |
+| **Color Swatches / Brand Pack** | **12-slot Office Theme XML** (`Design → Colors → Customize Colors` in PowerPoint/Word) |
+
+---
+
+## 4. CMYK / Print Pre-Flight Checklist (Zero Press Disasters!)
+- [ ] All raster photos **`>= 300 DPI`** at printed size (never stretched small JPEGs!).
+- [ ] Logos & QR codes are **vector (`SVG`/`PDF`)** or crisp `600 DPI+` monochrome PNG (scan QR with phone at printed scale!).
+- [ ] **`3 mm` bleed** around edge-to-edge backgrounds; critical text **`>= 5 mm` inside trim**.
+- [ ] Fonts **embedded** (or converted to curves/outlines on final press PDF for custom display Arabic fonts!).
+- [ ] Confirm press wants **RGB PDF** (digital laser printer) vs **CMYK PDF/X-1a** (offset press — run Scribus/Acrobat conversion!).
+- [ ] Arabic booklet spine on **RIGHT**, page numbers mirrored outer edge, RTL diacritics checked on physical paper proof.
+
+---
+
+## 5. Top Verified YouTube Videos & Migration Matrix
+- See full matrix file: [`../../templates/pub_eol_migration_matrix.md`](../../../templates/pub_eol_migration_matrix.md)
+- [PRO Animated PowerPoint Presentation - Easy Tutorial](https://www.youtube.com/watch?v=3TLjFhv9IRk) — *Slides by Sander* (`1,513,480`v, `EN`)
+- [What Microsoft doesn't want you to know about Microsoft Office](https://www.youtube.com/watch?v=diwvbVgloSw) — *Liron Segev* (`2,796,984`v, `EN`)
+- [12 Tips To Design Google Slides Like A Pro](https://www.youtube.com/watch?v=O5cNDVlrUng) — *Dean Stokes - Tech Tutorials* (`82,272`v, `EN`)

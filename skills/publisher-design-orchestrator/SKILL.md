@@ -1,15 +1,25 @@
 ---
 name: publisher-design-orchestrator
-description: Router for Microsoft Publisher retirement (Oct 2026!) migration to Word, PowerPoint, Designer, Google Slides & Canva.
+description: Router for Oct 2026 Publisher EOL migration, print layouts, Google Slides, and Canva flyers.
 ---
 
-# publisher-design-orchestrator *(v1.0.0 — Experimental)*
+# publisher-design-orchestrator *(v1.1.0 — Experimental)*
 
-Router for Microsoft Publisher retirement (Oct 2026!) migration to Word, PowerPoint, Designer, Google Slides & Canva.
+Discovery-first router for migrating **Microsoft Publisher** (retired **October 2026**!) to **Word**, **PowerPoint**, **Microsoft Designer**, **Google Slides**, or **Canva** — with print-ready CMYK/bleed & Arabic RTL safety.
 
-## Core Dual-Platform Rules (Microsoft ↔ Google)
-**2026 Critical Alert:** Microsoft **Publisher retired October 2026** (M365: Oct 1, 2026; LTSC/2021: Oct 13, 2026)! Never start new `.pub` files — convert legacy `.pub` to PDF and migrate editable assets to Word/PPT/Designer or Google Slides/Canva.
+## STOP & ASK — 6-Dimension Discovery Gate
+Before designing or migrating any publication, ask the user (skip only if they say *"use defaults"*):
+1. **Asset Type:** Flyer, trifold brochure, certificate, newsletter, business card, or multi-page booklet?
+2. **Legacy Source:** Existing `.pub` files needing migration before Oct 2026, or brand-new layout?
+3. **Target Platform:** Word, PowerPoint, Microsoft Designer, Google Slides, Canva, or Affinity/InDesign?
+4. **Delivery Medium:** Commercial press print (CMYK + bleed + crop marks) or digital screen/PDF (RGB)?
+5. **Paper Size & Language:** `A4`/`A5`/`Letter`? English LTR, Arabic RTL (mirrored margins/spine), or bilingual?
+6. **Batch / Brand Data:** One-off poster or mail-merge/batch certificates from Sheets/CSV + brand HEX/fonts?
 
-## Official References & Siblings
-- [playbook-and-videos.md](./references/playbook-and-videos.md)
+## Core Dual-Platform Rules
+- **ALERT:** Microsoft Publisher reaches **End of Life in October 2026** — NEVER build new deliverables in `.pub`!
+- Convert legacy `.pub` via **PDF** first (`Export → PDF` High Quality Print), rebuild editable masters in Word/PowerPoint/Slides/Canva, and respect `3 mm` (`0.125"`) bleed for edge-to-edge print.
+
+## Full Reference
+- [playbook-and-videos.md](./references/playbook-and-videos.md) — Oct 2026 EOL matrix, official limits, print/CMYK/RTL rules, troubleshooting & verified videos.
 - Ecosystem Index: [`../../docs/guides/OFFICE_ECOSYSTEM_INDEX.md`](../../docs/guides/OFFICE_ECOSYSTEM_INDEX.md)
